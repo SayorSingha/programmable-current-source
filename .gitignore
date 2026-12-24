@@ -1,0 +1,14 @@
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
+*.bak
+*.kicad_prl
+*.kicad_sch-bak
+*-backups/
+~*.lck
+build/
+*.elf
+*.hex
+*.o
